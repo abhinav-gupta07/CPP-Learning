@@ -1,0 +1,14 @@
+# C++ Learning
+
+This repository contains the programs I write while learning C++. I'm starting with the basics and will keep adding new programs as I learn more concepts.
+
+# Topics covered so far
+- Variables and data types
+- Input and output
+- Operators
+- Conditional statements
+- Loops
+
+I've added a short question at the beginning of each program so that I can easily revisit and practise it later.
+
+I'll keep updating this repository as I progress.
