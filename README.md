@@ -11,6 +11,7 @@ This repository contains the programs I write while learning C++. I'm starting w
 - Nested loops and pattern printing
 - Functions, parameters and return values
 - Mathematical and logical problems
+- Binary number system and number conversions
 
 I've added a short question at the beginning of each program so that I can easily revisit and practise it later.
 
